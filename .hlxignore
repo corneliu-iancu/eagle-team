@@ -12,5 +12,6 @@ build.mjs
 cypress/
 tools/picker/src/*
 tools/pdp-metadata/*
+tools/*.mjs
 plugins/experimentation/documentation/images/*
 sync-block-collection.sh
