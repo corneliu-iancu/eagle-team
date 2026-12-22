@@ -1,0 +1,12 @@
+# One-time bootstrap: AEM Code Sync reads this file once, when it is installed, to
+# seed the site configuration. Later changes here have no effect; make them in the
+# Configuration Service (https://www.aem.live/docs/config-service-setup).
+mountpoints:
+  /:
+    url: https://content.da.live/corneliu-iancu/eagle-team/
+    type: markup
+
+# Folder mapping is deprecated. It is here so product pages work from day one; replace
+# it with prerendered or authored pages before relying on SEO.
+folders:
+  /products/: /products/default
